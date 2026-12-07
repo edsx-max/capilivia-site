@@ -56,7 +56,7 @@ svg{flex:none}
  <h1>Capi Lívia<br>Salva o Mundo</h1>
  <p class="sub">11 mundos, 11 chefões e 5 pets.<br>Grátis e funciona offline!</p>
 
- <a class="btn play" id="play" href="https://play.google.com/store/apps/details?id=com.capilivia.salvaomundo&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlink_bio">
+ <a class="btn play" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.capilivia.salvaomundo&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlink_bio">
   <svg viewBox="0 0 24 26" width="26" height="28"><path d="M1.5 1.2L13.5 13 1.5 24.8C1 24.5.8 24 .8 23.4V2.6C.8 2 1 1.5 1.5 1.2Z" fill="#00a0ff"/><path d="M1.5 1.2C2 .9 2.7.9 3.3 1.2L17.6 9.3 13.5 13Z" fill="#00d36b"/><path d="M1.5 24.8L13.5 13 17.6 16.7 3.3 24.8C2.7 25.1 2 25.1 1.5 24.8Z" fill="#ff3a44"/><path d="M17.6 9.3L22 11.8C23.3 12.5 23.3 13.5 22 14.2L17.6 16.7 13.5 13Z" fill="#ffc107"/></svg>
   Baixar grátis na Google Play
  </a>
@@ -90,33 +90,11 @@ svg{flex:none}
 
  <img class="shot" src="img/tela_1.webp" alt="Tela do jogo Capi Lívia">
 
- <a class="btn play" style="margin-top:22px" href="https://play.google.com/store/apps/details?id=com.capilivia.salvaomundo&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlink_bio" onclick="document.getElementById('play').click();return false;">
+ <a class="btn play" style="margin-top:22px" target="_blank" rel="noopener" href="https://play.google.com/store/apps/details?id=com.capilivia.salvaomundo&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlink_bio">
   Baixar grátis agora
  </a>
 
- <div id="teste" style="margin-top:20px;font-size:14px">
-  <a class="btn soon" style="pointer-events:auto" href="intent://details?id=com.capilivia.salvaomundo#Intent;scheme=market;package=com.android.vending;end">T1</a>
-  <a class="btn soon" style="pointer-events:auto" href="intent://play.google.com/store/apps/details?id=com.capilivia.salvaomundo#Intent;scheme=https;package=com.android.vending;end">T2</a>
-  <a class="btn soon" style="pointer-events:auto" href="market://details?id=com.capilivia.salvaomundo">T3</a>
-  <a class="btn soon" style="pointer-events:auto" href="https://play.google.com/store/apps/details?id=com.capilivia.salvaomundo&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dlink_bio" target="_blank">T4</a>
- </div>
  <footer><a href="privacidade/">Política de Privacidade</a></footer>
 </main>
-<script>
-// No Android, abre direto o app da Play Store (o navegador do Instagram às vezes não abre links da Play).
-(function(){
- var btn=document.getElementById('play');
- if(!/android/i.test(navigator.userAgent))return;
- btn.addEventListener('click',function(e){
-  e.preventDefault();
-  var web=btn.href;
-  var ref=web.split('referrer=')[1]||'';
-  var t=setTimeout(function(){location.href=web;},1500);
-  window.addEventListener('blur',function(){clearTimeout(t);},{once:true});
-  document.addEventListener('visibilitychange',function(){if(document.hidden)clearTimeout(t);},{once:true});
-  location.href='intent://details?id=com.capilivia.salvaomundo'+(ref?'&referrer='+ref:'')+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(web)+';end';
- });
-})();
-</script>
 </body>
 </html>
