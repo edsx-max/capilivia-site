@@ -28,10 +28,10 @@
 <body>
 <main>
   <h1>Política de Privacidade</h1>
-  <p class="meta">CAPI LÍVIA - Salva o Mundo (Android) · Vigente desde: <strong>18/12/2026</strong> · Versão do app: <strong>1.7.0</strong></p>
+  <p class="meta">CAPI LÍVIA - Salva o Mundo (Android) · Vigente desde: <strong>23/12/2026</strong> · Versão do app: <strong>1.7.1</strong></p>
 
   <div class="box">
-    <p><strong>Resumo:</strong> o jogo não pede cadastro ou login e o progresso fica salvo somente no próprio aparelho. A partir da versão 1.5.0, o jogo oferece <strong>vídeos premiados opcionais</strong> (anúncios do Google AdMob): eles só aparecem quando o jogador toca em um botão para ganhar um prêmio no jogo. Para exibir esses vídeos, o Google coleta alguns dados técnicos, descritos abaixo. Os anúncios são configurados como direcionados a crianças, com conteúdo classificado como livre (G) e sem uso do identificador de publicidade. A partir da versão 1.7.0, também é possível digitar um <strong>código de brinde</strong> opcional para ganhar um pet: só nesse momento o jogo envia ao nosso servidor o código digitado e um número aleatório criado pelo próprio jogo.</p>
+    <p><strong>Resumo:</strong> o jogo não pede cadastro ou login e o progresso fica salvo somente no próprio aparelho. A partir da versão 1.5.0, o jogo oferece <strong>vídeos premiados opcionais</strong> (anúncios do Google AdMob): eles só aparecem quando o jogador toca em um botão para ganhar um prêmio no jogo. Para exibir esses vídeos, o Google coleta alguns dados técnicos, descritos abaixo. Os anúncios são configurados como direcionados a crianças, com conteúdo classificado como livre (G) e sem uso do identificador de publicidade. A partir da versão 1.7.0, também é possível digitar um <strong>código de brinde</strong> opcional para ganhar um prêmio no jogo: só nesse momento o jogo envia ao nosso servidor o código digitado e um número aleatório criado pelo próprio jogo. A partir da versão 1.7.1, o jogo também <strong>busca novidades</strong> na internet (eventos, presentes e avisos): ele só baixa um arquivo igual para todos e não envia nenhum dado do jogador.</p>
   </div>
 
   <h2>1. Quem é o responsável</h2>
@@ -44,6 +44,7 @@
     <tr><td>Preferências: som, música, sensibilidade e calibração do controle por inclinação, dificuldade</td><td>Somente no aparelho</td><td>Manter suas configurações</td></tr>
     <tr><td>Sensor de movimento (acelerômetro)</td><td>Lido em tempo real; não é gravado</td><td>Mover a personagem ao inclinar o celular</td></tr>
     <tr><td>Número aleatório da instalação, criado pelo próprio jogo</td><td>No aparelho; enviado ao nosso servidor somente ao resgatar um código de brinde</td><td>Confirmar o resgate do brinde (item 2.2)</td></tr>
+    <tr><td>Novidades baixadas da internet e quais presentes, códigos e avisos já foram usados ou vistos</td><td>Somente no aparelho</td><td>Mostrar os eventos do período e não repetir prêmios nem avisos (item 2.3)</td></tr>
   </table>
   <p>O jogo não pede nem usa: nome, e-mail, telefone, contatos, localização por GPS, câmera, microfone, fotos/arquivos nem o identificador de publicidade (ID de publicidade do Android).</p>
 
@@ -52,22 +53,29 @@
   <p>Para exibir e medir os vídeos e prevenir fraudes, o SDK do Google coleta e envia ao Google, de forma criptografada: o <strong>endereço IP</strong> (que pode indicar a localização aproximada, como cidade), <strong>interações com o anúncio e com o app</strong> (por exemplo, abertura do app, toques e visualização do vídeo), <strong>informações de diagnóstico</strong> (falhas e desempenho) e o <strong>identificador do conjunto de apps</strong> (app set ID). O jogo remove a permissão do ID de publicidade. Esse tratamento segue a política do Google: <a href="https://policies.google.com/technologies/partner-sites">como o Google usa informações de apps que usam seus serviços</a>.</p>
 
   <h2>2.2. Códigos de brinde</h2>
-  <p>Em “Configurações &gt; Código especial”, é possível digitar um código de brinde para ganhar um pet no jogo. Isso é opcional. Somente quando alguém confirma um código, o jogo envia ao nosso servidor, de forma criptografada (HTTPS):</p>
+  <p>Em “Configurações &gt; Código especial”, é possível digitar um código de brinde para ganhar um prêmio no jogo: um pet, um traje, moedas do jogo ou cargas de jato. Isso é opcional. Somente quando alguém confirma um código, o jogo envia ao nosso servidor, de forma criptografada (HTTPS):</p>
   <ul>
     <li>o <strong>código digitado</strong>;</li>
     <li>um <strong>número aleatório da instalação</strong>, criado pelo próprio jogo. Ele não é derivado do aparelho, da conta Google nem do identificador de publicidade.</li>
   </ul>
-  <p>Quando o código é aceito, guardamos junto do registro dele o número aleatório da instalação e a data e a hora do resgate. Usamos isso somente para que cada código valha uma única vez e para que a mesma instalação possa repetir o resgate se a internet cair. Não usamos esses dados para publicidade nem para criar perfis, e não pedimos nome, e-mail ou idade.</p>
-  <p>O servidor é hospedado pela <strong>Cloudflare</strong>, que presta esse serviço para nós. Como em qualquer conexão pela internet, o endereço IP é recebido durante o envio; nós o usamos apenas no momento, para limitar tentativas repetidas, e não o gravamos em nosso banco de dados. Veja a <a href="https://www.cloudflare.com/privacypolicy/">Política de Privacidade da Cloudflare</a>.</p>
+  <p>Alguns códigos valem para uma pessoa só; outros são de campanhas, em que várias pessoas usam o mesmo código. Nos dois casos, quando o código é aceito, guardamos junto do registro dele o número aleatório da instalação e a data e a hora do resgate. Usamos isso somente para que cada instalação receba o prêmio uma única vez, para respeitar o limite de usos do código e para que a mesma instalação possa repetir o resgate se a internet cair. Não usamos esses dados para publicidade nem para criar perfis, e não pedimos nome, e-mail ou idade.</p>
+  <p>O servidor é hospedado pela <strong>Cloudflare</strong>, que presta esse serviço para nós. Como em qualquer conexão pela internet, o endereço IP é recebido durante o envio; nós o usamos apenas no momento, junto com o número aleatório da instalação, para limitar tentativas repetidas, e não o gravamos em nosso banco de dados. Veja a <a href="https://www.cloudflare.com/privacypolicy/">Política de Privacidade da Cloudflare</a>.</p>
   <p>O registro do resgate fica guardado enquanto for necessário para impedir o reuso do código, e pode ser apagado antes a pedido, pelo e-mail do item 7.</p>
 
+  <h2>2.3. Novidades do jogo</h2>
+  <p>A partir da versão 1.7.1, quando o menu é aberto com internet, o jogo baixa um pequeno arquivo de novidades, no máximo a cada 6 horas depois de uma busca que deu certo. Ele traz informações como eventos (por exemplo, moedas em dobro), presentes, preços de itens com moedas do jogo, ajustes de dificuldade e avisos. O arquivo é <strong>o mesmo para todos os jogadores</strong>.</p>
+  <p>Nessa busca, o jogo <strong>não envia</strong> o número aleatório da instalação, o progresso nem qualquer outro dado do jogador. O arquivo fica hospedado na <strong>Cloudflare</strong>, que, como em qualquer conexão pela internet, recebe o endereço IP para entregar o arquivo. Nós não gravamos esse endereço nem o usamos para identificar alguém. Sem internet, o jogo funciona normalmente.</p>
+
+  <h2>2.4. Notificações</h2>
+  <p>As notificações são opcionais e dependem da permissão do Android. Elas podem ser desligadas em “Configurações &gt; Notificações” ou nas configurações do celular. São marcadas pelo jogo <strong>no próprio aparelho</strong>, inclusive as mensagens que chegam no arquivo de novidades. Não usamos serviço de envio de notificações nem criamos identificador para isso.</p>
+
   <h2>3. Armazenamento e compartilhamento</h2>
-  <p>Os dados do jogo ficam na área privada do aplicativo no aparelho. Nós não recebemos o progresso do jogo. O jogo usa a internet para os vídeos premiados opcionais do Google AdMob (item 2.1) e para o resgate opcional de códigos de brinde (item 2.2). Não vendemos dados.</p>
+  <p>Os dados do jogo ficam na área privada do aplicativo no aparelho. Nós não recebemos o progresso do jogo. O jogo usa a internet para os vídeos premiados opcionais do Google AdMob (item 2.1), para o resgate opcional de códigos de brinde (item 2.2) e para baixar as novidades do jogo (item 2.3). Não vendemos dados.</p>
   <p>Ao desinstalar o aplicativo ou apagar seus dados nas configurações do Android, o progresso é apagado e não pode ser recuperado por nós, pois não temos cópia dele.</p>
   <p>A loja Google Play e o sistema Android podem tratar informações de acordo com as políticas próprias do Google (por exemplo, para download e atualização do aplicativo); isso não é controlado pelo jogo.</p>
 
   <h2>4. Crianças</h2>
-  <p>O jogo é destinado ao público geral, incluindo crianças. Ele não pede dados pessoais, não tem chat e não tem compras com dinheiro real. O único link do próprio jogo para fora do aplicativo é o convite para avaliar o jogo na Google Play, protegido por uma pergunta para os responsáveis. Os únicos anúncios são os vídeos premiados opcionais do item 2.1, configurados para público infantil (direcionados a crianças, conteúdo livre, sem anúncios personalizados). O código de brinde é opcional e não pede nenhum dado da criança. As “moedas” do jogo são fictícias e ganhas apenas jogando.</p>
+  <p>O jogo é destinado ao público geral, incluindo crianças. Ele não pede dados pessoais, não tem chat e não tem compras com dinheiro real. Os únicos links do próprio jogo para fora do aplicativo são a página do jogo na Google Play (para avaliar ou atualizar) e esta política, todos protegidos por uma pergunta para os responsáveis. Os únicos anúncios são os vídeos premiados opcionais do item 2.1, configurados para público infantil (direcionados a crianças, conteúdo livre, sem anúncios personalizados). O código de brinde é opcional e não pede nenhum dado da criança. As “moedas” do jogo são fictícias, não podem ser compradas e são ganhas jogando, em vídeos premiados, em presentes ou com códigos de brinde.</p>
   <p>Pais e responsáveis podem entrar em contato pelo e-mail abaixo para qualquer dúvida.</p>
 
   <h2>5. Seus direitos (LGPD)</h2>
